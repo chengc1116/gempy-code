@@ -1,0 +1,6 @@
+X,Y,Z,dip,azimuth,polarity,formation
+100,100,-5,10,180,1,sandstone
+500,500,-155,15,180,1,shale
+400,400,-355,5,180,1,basement
+300,300,-5,10,200,1,sandstone
+500,100,-155,15,190,1,shale

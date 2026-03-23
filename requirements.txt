@@ -1,0 +1,8 @@
+gradio>=4.0.0
+pandas>=2.0.0
+dashscope>=1.14.0
+openai>=1.0.0
+gempy>=2025.2.0
+gempy-viewer>=2025.1.0
+pyvista>=0.40.0
+subsurface>=2024.2.0
